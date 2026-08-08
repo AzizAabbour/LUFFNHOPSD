@@ -3,13 +3,14 @@ import Lenis from 'lenis';
 import Loader from './components/Loader';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Stats from './components/Stats';
 import YoutubeShowcase from './components/YoutubeShowcase';
 import InstagramReels from './components/InstagramReels';
 import Features from './components/Features';
 import Pricing from './components/Pricing';
+import Process from './components/Process';
 import Reviews from './components/Reviews';
 import Footer from './components/Footer';
-import CustomCursor from './components/CustomCursor';
 import ScrollToTop from './components/ScrollToTop';
 
 
@@ -48,7 +49,6 @@ export default function App() {
 
   return (
     <>
-      <CustomCursor />
       <ScrollToTop />
 
       {loading && <Loader onComplete={handleLoaderComplete} />}
@@ -57,10 +57,12 @@ export default function App() {
       >
         <Navbar />
         <Hero />
+        <Stats />
         <YoutubeShowcase />
         <InstagramReels />
         <Features />
         <Pricing />
+        <Process />
         <Reviews />
         <Footer />
       </div>

@@ -24,7 +24,7 @@ const packages = [
   },
   {
     name: 'Premium',
-    price: '$150',
+    price: '$199',
     features: [
       '10 Thumbnails',
       'High Quality Design',
@@ -42,7 +42,7 @@ const packages = [
   },
   {
     name: 'Premium Plus',
-    price: '$200',
+    price: '$299',
     features: [
       '10 Thumbnails',
       'Version A/B',
